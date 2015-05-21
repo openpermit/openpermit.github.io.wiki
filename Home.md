@@ -22,7 +22,7 @@ Milestones:
 10. Second Drop of Miami-Dade backend implementation --> September 25
 11. Third drop of mobile App (Windows) --> October 9
 12. Demo to Knight Foundation and Miami-Dade officials --> October 23
-	13. Planning for new cycle (after feedback) --> November 2
+13. Planning for new cycle (after feedback) --> November 2
 	
 Possible Code for America contributions on: (1, 3, 4, 7, 9, 12)
 Possible Miami-Dade County IT contributions on: (3, 8, 10, 12)
