@@ -2,20 +2,26 @@ Welcome to the openpermit wiki!
 
 Here is the plan this year for OpenPermit:
 
-Developer Milestones:
+Development Milestones:
 
 1. Design Collaboration Workflow --> Jun 30
 2. Create OpenPermit Foundation --> July 3
 3. Collect Miami-Dade permit Data points --> July 10 
 4. Implement Collaboration Workflow --> July 17
 6. Release Reference Implementation (Accela) --> July 31
-7. First drop of Mapping App Sample --> August 8
+7. First drop of Mapping and Search App Sample --> August 8
 8. First Drop of Miami-Dade backend implementation --> August 21
 9. First Drop of mobile App Sample --> September 11
 10. Second Drop of Miami-Dade backend implementation --> September 25
 11. Second drop of mobile App --> October 9
 12. Demo to Knight Foundation and Miami-Dade officials --> October 23
 13. Planning for new cycle (after feedback) --> November 2
+
+Developer Wishlist (Resources Needed)
+
+1. CityWorks backend implementation
+2. Tyler EnerGov backend implementation
+3. Solar Permit integration. 
 
 Growing the Community:
 
