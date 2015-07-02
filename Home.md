@@ -18,6 +18,7 @@ Developer Milestones:
 13. Planning for new cycle (after feedback) --> November 2
 
 Growing the Community:
+
 1. Re-Design the OpenPermit Website
 2. Formulate Value Proposition for Jurisdictions (Social and Economical)
 3. Business Case template for Potential Exploiter of Standard
