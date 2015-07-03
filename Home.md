@@ -1,6 +1,6 @@
 Welcome to the openpermit wiki!
 
-Here is the plan this year for OpenPermit:
+OpenPermit plan for 2015:
 
 Development Milestones:
 
