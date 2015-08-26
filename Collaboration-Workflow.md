@@ -50,7 +50,7 @@ The following is a sample workflow that will guide you on how to quickly contrib
     Switched to branch 'master'
     Your branch is up-to-date with 'origin/master'.
 
-11- Merge openpermit/master with origin/master
+11- Merge openpermit/master with origin/master. Important step to keep your fork synchronized with openpermit repo
 
     C:\Users\David\Documents\GitHub\OpenPermit.NET [master]> git fetch openpermit
     C:\Users\David\Documents\GitHub\OpenPermit.NET [master]> git merge openpermit/master
