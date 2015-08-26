@@ -7,13 +7,13 @@ The following is a sample workflow that will guide you on how to quickly contrib
 2- Clone your fork locally:
 
     C:\Users\David\Documents\GitHub> git clone https://github.com/dperaza4openpermit/OpenPermit.NET.git
-Cloning into 'OpenPermit.NET'...
-remote: Counting objects: 109, done.
-remote: Total 109 (delta 0), reused 0 (delta 0), pack-reused 109
-Receiving objects: 100% (109/109), 119.94 KiB | 0 bytes/s, done.
-Resolving deltas: 100% (56/56), done.
-Checking connectivity... done.
-C:\Users\David\Documents\GitHub>
+    Cloning into 'OpenPermit.NET'...
+    remote: Counting objects: 109, done.
+    remote: Total 109 (delta 0), reused 0 (delta 0), pack-reused 109
+    Receiving objects: 100% (109/109), 119.94 KiB | 0 bytes/s, done.
+    Resolving deltas: 100% (56/56), done.
+    Checking connectivity... done.
+    C:\Users\David\Documents\GitHub>
 
 3- Change Directory to your local repo
 
