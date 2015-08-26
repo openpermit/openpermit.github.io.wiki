@@ -40,5 +40,4 @@ The following is a sample workflow that will guide you on how to quickly contrib
     origin  https://github.com/dperaza4openpermit/OpenPermit.NET.git (fetch)
     origin  https://github.com/dperaza4openpermit/OpenPermit.NET.git (push)
 
-8- Make a pull request to openpermit/master. You can use the 
-
+8- Make a pull request to openpermit/master. You can use the [github method](https://help.github.com/articles/creating-a-pull-request/) but we recommend using the [github for windows client](https://github.com/blog/1969-create-pull-requests-in-github-for-windows)
