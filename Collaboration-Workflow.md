@@ -19,24 +19,23 @@ The following is a sample workflow that will guide you on how to quickly contrib
 
 4- Create and checkout topic branch. Important step to keep master clean. This will avoid conflict while we synch master in fork with master in openpermit repos.
 
-C:\Users\David\Documents\GitHub\OpenPermit.NET [master]> git checkout -b adding-webapi-comments
-
-Switched to a new branch 'adding-webapi-comments'
-C:\Users\David\Documents\GitHub\OpenPermit.NET [adding-webapi-comments]>
+    C:\Users\David\Documents\GitHub\OpenPermit.NET [master]> git checkout -b adding-webapi-comments
+    Switched to a new branch 'adding-webapi-comments'
+    C:\Users\David\Documents\GitHub\OpenPermit.NET [adding-webapi-comments]>
 
 5- Make changes to your Code with your favorite editor/IDE. We recommend Visual Studio 2013 or later.
 
 6- Add and Commit your changes. Make sure you add a commit message
 
-C:\Users\David\Documents\GitHub\OpenPermit.NET [adding-webapi-comments +0 ~1 -0]> git commit -a
-[adding-webapi-comments 3004221] Adding comments to the OpenPermit WebAPI Controller
- 1 file changed, 4 insertions(+)
+    C:\Users\David\Documents\GitHub\OpenPermit.NET [adding-webapi-comments +0 ~1 -0]> git commit -a
+    [adding-webapi-comments 3004221] Adding comments to the OpenPermit WebAPI Controller
+    1 file changed, 4 insertions(+)
 
 7- Make sure you have remotes setup pointing to openpermit repo
 
-C:\Users\David\Documents\GitHub\OpenPermit.NET [adding-webapi-comments]> git remote add openpermit https://github.com/openpermit/OpenPermit.NET.git
-C:\Users\David\Documents\GitHub\OpenPermit.NET [adding-webapi-comments]> git remote -v
-openpermit      https://github.com/openpermit/OpenPermit.NET.git (fetch)
-openpermit      https://github.com/openpermit/OpenPermit.NET.git (push)
-origin  https://github.com/dperaza4openpermit/OpenPermit.NET.git (fetch)
-origin  https://github.com/dperaza4openpermit/OpenPermit.NET.git (push)
+    C:\Users\David\Documents\GitHub\OpenPermit.NET [adding-webapi-comments]> git remote add openpermit     https://github.com/openpermit/OpenPermit.NET.git
+    C:\Users\David\Documents\GitHub\OpenPermit.NET [adding-webapi-comments]> git remote -v
+    openpermit      https://github.com/openpermit/OpenPermit.NET.git (fetch)
+    openpermit      https://github.com/openpermit/OpenPermit.NET.git (push)
+    origin  https://github.com/dperaza4openpermit/OpenPermit.NET.git (fetch)
+    origin  https://github.com/dperaza4openpermit/OpenPermit.NET.git (push)
