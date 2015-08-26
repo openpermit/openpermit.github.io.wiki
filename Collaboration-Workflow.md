@@ -2,8 +2,8 @@ We will be using the Fork/Pull Request Github workflow see [GitHub Collaboration
 
 The following is a sample workflow that will guide you on how to quickly contribute to this project. We recommend using github for windows shell. Configure your identity using [git config](https://git-scm.com/book/en/v2/Getting-Started-First-Time-Git-Setup)
 
-1. Fork the Repository you will like to contribute to. This will create a copy of the repo under your github account.
-2. Clone your fork locally:
+1- Fork the Repository you will like to contribute to. This will create a copy of the repo under your github account.
+2- Clone your fork locally:
 
 C:\Users\David\Documents\GitHub> git clone https://github.com/dperaza4openpermit/OpenPermit.NET.git
 Cloning into 'OpenPermit.NET'...
@@ -14,21 +14,21 @@ Resolving deltas: 100% (56/56), done.
 Checking connectivity... done.
 C:\Users\David\Documents\GitHub>
 
-3. Change Directory to your local repo
-4. Create and checkout topic branch. Important step to keep master clean. This will avoid conflict while we synch master in fork with master in openpermit repos.
+3- Change Directory to your local repo
+4- Create and checkout topic branch. Important step to keep master clean. This will avoid conflict while we synch master in fork with master in openpermit repos.
 
 C:\Users\David\Documents\GitHub\OpenPermit.NET [master]> git checkout -b adding-webapi-comments
 Switched to a new branch 'adding-webapi-comments'
 C:\Users\David\Documents\GitHub\OpenPermit.NET [adding-webapi-comments]>
 
-5. Make changes to your Code with your favorite editor/IDE. We recommend Visual Studio 2013 or later.
-6. Add and Commit your changes. Make sure you add a commit message
+5- Make changes to your Code with your favorite editor/IDE. We recommend Visual Studio 2013 or later.
+6- Add and Commit your changes. Make sure you add a commit message
 
 C:\Users\David\Documents\GitHub\OpenPermit.NET [adding-webapi-comments +0 ~1 -0]> git commit -a
 [adding-webapi-comments 3004221] Adding comments to the OpenPermit WebAPI Controller
  1 file changed, 4 insertions(+)
 
-7. Make sure you have remotes setup pointing to openpermit repo
+7- Make sure you have remotes setup pointing to openpermit repo
 
 C:\Users\David\Documents\GitHub\OpenPermit.NET [adding-webapi-comments]> git remote add openpermit https://github.com/openpermit/OpenPermit.NET.git
 C:\Users\David\Documents\GitHub\OpenPermit.NET [adding-webapi-comments]> git remote -v
