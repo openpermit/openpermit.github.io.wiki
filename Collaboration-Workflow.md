@@ -31,7 +31,7 @@ The following is a sample workflow that will guide you on how to quickly contrib
     [adding-webapi-comments 3004221] Adding comments to the OpenPermit WebAPI Controller
     1 file changed, 4 insertions(+)
 
-7- Make sure you have remotes setup pointing to openpermit repo
+7- Make sure you have remotes pointing to openpermit repo
 
     C:\Users\David\Documents\GitHub\OpenPermit.NET [adding-webapi-comments]> git remote add openpermit     https://github.com/openpermit/OpenPermit.NET.git
     C:\Users\David\Documents\GitHub\OpenPermit.NET [adding-webapi-comments]> git remote -v
@@ -39,3 +39,6 @@ The following is a sample workflow that will guide you on how to quickly contrib
     openpermit      https://github.com/openpermit/OpenPermit.NET.git (push)
     origin  https://github.com/dperaza4openpermit/OpenPermit.NET.git (fetch)
     origin  https://github.com/dperaza4openpermit/OpenPermit.NET.git (push)
+
+8- Make a pull request
+
