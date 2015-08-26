@@ -40,4 +40,22 @@ The following is a sample workflow that will guide you on how to quickly contrib
     origin  https://github.com/dperaza4openpermit/OpenPermit.NET.git (fetch)
     origin  https://github.com/dperaza4openpermit/OpenPermit.NET.git (push)
 
-8- Make a pull request to openpermit/master. You can use the [github method](https://help.github.com/articles/creating-a-pull-request/) but we recommend using the [github for windows client](https://github.com/blog/1969-create-pull-requests-in-github-for-windows)
+8- Make a pull request to openpermit/master. You can use the [github method](https://help.github.com/articles/creating-a-pull-request/) but we recommend using the [github for windows client](https://github.com/blog/1969-create-pull-requests-in-github-for-windows) due to its simplicity.
+
+9- Track pull request for comments you may need to repeat steps 6, 7 and 8 using --amend for commit step.
+
+10- Check out your fork master branch
+
+    C:\Users\David\Documents\GitHub\OpenPermit.NET [adding-webapi-comments]> git checkout master
+    Switched to branch 'master'
+    Your branch is up-to-date with 'origin/master'.
+
+11- Merge openpermit/master with origin/master
+
+    C:\Users\David\Documents\GitHub\OpenPermit.NET [master]> git fetch openpermit
+    C:\Users\David\Documents\GitHub\OpenPermit.NET [master]> git merge openpermit/master
+    Updating 2654619..fa14eb0
+    Fast-forward
+     Src/OpenPermit/OpenPermitController.cs | 4 ++++
+     1 file changed, 4 insertions(+)
+    C:\Users\David\Documents\GitHub\OpenPermit.NET [master]>
