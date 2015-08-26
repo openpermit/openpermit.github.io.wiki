@@ -4,7 +4,7 @@ OpenPermit plan for 2015:
 
 Development Milestones:
 
-1. Design Collaboration Workflow --> Jun 30
+1. Design [Collaboration Workflow](https://help.github.com/categories/collaborating/) --> Jun 30
 2. Create OpenPermit Foundation --> July 3
 3. Collect Miami-Dade permit Data points --> July 10 
 4. Implement Collaboration Workflow --> July 17
