@@ -1,6 +1,6 @@
 We will be using the Fork/Pull Request Github workflow see [GitHub Collaboration Guide](https://help.github.com/categories/collaborating/) for details.
 
-The following is a sample workflow that will guide you on how to quickly contribute to this project. We recommend using github for windows shell. Configure your identity using [git config](https://git-scm.com/book/en/v2/Getting-Started-First-Time-Git-Setup)
+The following is a sample workflow that will guide you on how to quickly contribute to this project. Configure your identity using [git config](https://git-scm.com/book/en/v2/Getting-Started-First-Time-Git-Setup)
 
 1- Fork the Repository you will like to contribute to. This will create a copy of the repo under your github account.
 
@@ -40,7 +40,7 @@ The following is a sample workflow that will guide you on how to quickly contrib
     origin  https://github.com/dperaza4openpermit/OpenPermit.NET.git (fetch)
     origin  https://github.com/dperaza4openpermit/OpenPermit.NET.git (push)
 
-8- Make a pull request to openpermit/master. You can use the [github method](https://help.github.com/articles/creating-a-pull-request/) but we recommend using the [github for windows client](https://github.com/blog/1969-create-pull-requests-in-github-for-windows) due to its simplicity.
+8- Make a pull request to openpermit/master. You can use the [github pull request method](https://help.github.com/articles/creating-a-pull-request/)
 
 9- Track pull request for comments you may need to repeat steps 6, 7 and 8 using --amend for commit step.
 
@@ -59,3 +59,14 @@ The following is a sample workflow that will guide you on how to quickly contrib
      Src/OpenPermit/OpenPermitController.cs | 4 ++++
      1 file changed, 4 insertions(+)
     C:\Users\David\Documents\GitHub\OpenPermit.NET [master]>
+
+12 - Push your changes to Fork upstream.
+    C:\Users\David\Documents\GitHub\OpenPermit.NET [master +1 ~0 -0 !]> git push origin
+    Counting objects: 40, done.
+    Delta compression using up to 4 threads.
+    Compressing objects: 100% (16/16), done.
+    Writing objects: 100% (16/16), 3.02 KiB | 0 bytes/s, done.
+    Total 16 (delta 13), reused 0 (delta 0)
+    To https://github.com/dperaza4openpermit/OpenPermit.NET.git
+       2654619..ae3954a  master -> master
+    C:\Users\David\Documents\GitHub\OpenPermit.NET [master +1 ~0 -0 !]> git pull
