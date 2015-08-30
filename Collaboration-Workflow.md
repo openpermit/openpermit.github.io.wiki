@@ -61,6 +61,7 @@ The following is a sample workflow that will guide you on how to quickly contrib
     C:\Users\David\Documents\GitHub\OpenPermit.NET [master]>
 
 12 - Push your changes to Fork upstream.
+
     C:\Users\David\Documents\GitHub\OpenPermit.NET [master +1 ~0 -0 !]> git push origin
     Counting objects: 40, done.
     Delta compression using up to 4 threads.
