@@ -68,5 +68,5 @@ The following is a sample workflow that will guide you on how to quickly contrib
     Writing objects: 100% (16/16), 3.02 KiB | 0 bytes/s, done.
     Total 16 (delta 13), reused 0 (delta 0)
     To https://github.com/dperaza4openpermit/OpenPermit.NET.git
-       2654619..ae3954a  master -> master
+    2654619..ae3954a  master -> master
     C:\Users\David\Documents\GitHub\OpenPermit.NET [master +1 ~0 -0 !]> git pull
