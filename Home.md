@@ -8,9 +8,9 @@ Development Milestones:
 2. Create OpenPermit Foundation --> July 3
 3. Collect Miami-Dade permit Data points --> July 10 
 4. Implement Collaboration Workflow --> July 17
-6. Release Reference Implementation (Accela) --> July 31
+6. Release [Reference Implementation (Accela)](https://github.com/openpermit/OpenPermit.NET) --> July 31
 7. First drop of Mapping and Search App Sample --> August 8
-8. First Drop of Miami-Dade backend implementation --> August 21
+8. First Drop of [Miami-Dade backend implementation](https://github.com/openpermit/OpenPermit.NET) --> August 21
 9. First Drop of mobile App Sample --> September 11
 10. Second Drop of Miami-Dade backend implementation --> September 25
 11. Second drop of mobile App --> October 9
