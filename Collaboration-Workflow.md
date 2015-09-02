@@ -19,11 +19,11 @@ The following is a sample workflow that will guide you on how to quickly contrib
 
 4- Create and checkout topic branch. Important step to keep master clean. This will avoid conflict while we synch master in fork with master in openpermit repos.
 
-    C:\Users\David\Documents\GitHub\OpenPermit.NET [master]> git checkout -b adding-webapi-comments
+    C:\Users\David\Documents\GitHub\OpenPermit.NET [master]> git branch -u origin/adding-webapi-comments
     Switched to a new branch 'adding-webapi-comments'
     C:\Users\David\Documents\GitHub\OpenPermit.NET [adding-webapi-comments]>
 
-5- Make changes to your Code with your favorite editor/IDE. We recommend Visual Studio 2013 or later.
+5- Make changes to your Code with your favorite editor/IDE.
 
 6- Add and Commit your changes. Make sure you add a commit message
 
@@ -40,11 +40,23 @@ The following is a sample workflow that will guide you on how to quickly contrib
     origin  https://github.com/dperaza4openpermit/OpenPermit.NET.git (fetch)
     origin  https://github.com/dperaza4openpermit/OpenPermit.NET.git (push)
 
-8- Make a pull request to openpermit/master. You can use the [github pull request method](https://help.github.com/articles/creating-a-pull-request/)
+8- Push your changes to your fork's branch
+ 
+    C:\Users\David\Documents\GitHub\OpenPermit.NET [master]> git push
+    Counting objects: 20, done.
+    Delta compression using up to 8 threads.
+    Compressing objects: 100% (5/5), done.
+    Writing objects: 100% (5/5), 436 bytes | 0 bytes/s, done.
+    Total 5 (delta 4), reused 0 (delta 0)
+    To https://github.com/dperaza4openpermit/OpenPermit.NET.git
+    eb53cb3..d1c6a9e  adding-webapi-comments -> adding-webapi-comments
+    C:\Users\David\Documents\GitHub\OpenPermit.NET [adding-webapi-comments]>
 
-9- Track pull request for comments you may need to repeat steps 6, 7 and 8 using --amend for commit step.
+9- Make a pull request to openpermit/master. You can use the [github pull request method](https://help.github.com/articles/creating-a-pull-request/)
 
-10- Check out your fork master branch
+9- Track pull request for comments you may need to repeat steps 5, 6, 8 and 9 using --amend for commit step.
+
+10- Once your pull request is approved and merged make sure to sync your fork's master branch. Check out your fork master branch
 
     C:\Users\David\Documents\GitHub\OpenPermit.NET [adding-webapi-comments]> git checkout master
     Switched to branch 'master'
