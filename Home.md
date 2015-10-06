@@ -27,6 +27,6 @@ Growing the Community:
 
 1. Re-Design the OpenPermit Website
 2. Formulate Value Proposition for Jurisdictions (Social and Economical)
-3. Business Case template for Potential Exploiter of Standard
+3. Business Cases template for Potential Exploiter of Standard (Innovation Projects)
 4. Marketing Campaign
 5. Fundraising
