@@ -42,7 +42,7 @@ The following is a sample workflow that will guide you on how to quickly contrib
 
 8- Push your changes to your fork's branch
  
-    C:\Users\David\Documents\GitHub\OpenPermit.NET [master]> git push
+    C:\Users\David\Documents\GitHub\OpenPermit.NET [master]> git push --set-upstream origin adding-webapi-comments
     Counting objects: 20, done.
     Delta compression using up to 8 threads.
     Compressing objects: 100% (5/5), done.
