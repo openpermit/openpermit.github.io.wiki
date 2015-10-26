@@ -19,7 +19,7 @@ The following is a sample workflow that will guide you on how to quickly contrib
 
 4- Create and checkout topic branch. Important step to keep master clean. This will avoid conflict while we synch master in fork with master in openpermit repos.
 
-    C:\Users\David\Documents\GitHub\OpenPermit.NET [master]> git branch -u origin/adding-webapi-comments
+    C:\Users\David\Documents\GitHub\OpenPermit.NET [master]> git branch adding-webapi-comments
     Switched to a new branch 'adding-webapi-comments'
     C:\Users\David\Documents\GitHub\OpenPermit.NET [adding-webapi-comments]>
 
